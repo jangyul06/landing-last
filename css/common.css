@@ -1,0 +1,46 @@
+body {
+    width: 100%;
+    overflow-x: hidden;
+    color: #3D2515;
+    background-color: #000000;
+    font-family: "Lora";
+    line-height: 1.5;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.15;
+}
+
+p {
+    overflow-wrap: break-word;
+}
+
+section {
+    position: relative;
+    width: 100%;
+}
+
+html,
+body {
+    margin: 0;
+    width: 100%;
+}
+
+body {
+    overflow-x: hidden;
+    background-color: #000000
+}

@@ -1,0 +1,1030 @@
+/* ================================
+   TABLET RESPONSIVE
+   768px ~ 1023px
+================================ */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* HEADER */
+    .eyebrow {
+        font-size: 24px;
+    }
+
+    .main-nav {
+        gap: 12px;
+    }
+
+    .main-nav span {
+        width: 130px;
+        height: 45px;
+        font-size: 14px;
+    }
+
+    /* INTRO */
+    .intro h1 {
+        font-size: 15vw;
+    }
+
+    .scroll-note {
+        width: 42vw;
+        font-size: 2vw;
+    }
+
+    /* WELCOME */
+    .welcome-frame {
+        width: 75%;
+        height: 540px;
+    }
+
+    .welcome-caption {
+        width: 75%;
+        padding: 18px 22px;
+    }
+
+    .welcome-caption h2 {
+        font-size: 3.2vw;
+    }
+
+    .welcome-caption p {
+        font-size: 1.8vw;
+    }
+
+    /* TINY WORLD */
+    .tiny-world-caption {
+        width: 48%;
+        padding: 25px;
+    }
+
+    .tiny-world-caption h2 {
+        font-size: 3vw;
+    }
+
+    .tiny-world-caption p {
+        font-size: 14px;
+    }
+
+    .tiny-world-character {
+        width: 35vw;
+    }
+
+    /* DIFFERENT */
+    /* DIFFERENT */
+    .different-section {
+        padding: 120px 4% 200px;
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .different-heading {
+        width: 70%;
+        margin-bottom: 45px;
+        transform: translateX(20px);
+    }
+
+    .different-heading h2 {
+        font-size: 4.5vw;
+    }
+
+    .different-heading p {
+        font-size: 2vw;
+    }
+
+    .different-card-section {
+        gap: 2vw;
+        min-height: 760px;
+        transform: translateY(-220px);
+    }
+
+    .different,
+    .different-brrower-card {
+        width: 27vw;
+        min-height: 330px;
+        padding: 20px 15px;
+    }
+
+    .human-card img,
+    .different-brrower-card img {
+        width: 14vw;
+        height: 14vw;
+    }
+
+    .different h3,
+    .different-brrower-card h3 {
+        font-size: 2.5vw;
+    }
+
+    .different ul,
+    .different-brrower-card ul {
+        flex-wrap: wrap;
+        font-size: 13px;
+    }
+
+    .different p,
+    .different-brrower-card p {
+        font-size: 13px;
+    }
+
+    .different-shadowimage img {
+        width: 22vw;
+        height: 600px;
+    }
+
+    /* CAUTION */
+
+
+    .caution-card-section {
+        gap: 1.5vw;
+        width: 94%;
+    }
+
+    .caution-card-cat,
+    .caution-card-people,
+    .caution-card-cricket,
+    .caution-card-rain {
+        min-height: 360px;
+        padding: 20px 12px;
+    }
+
+    .caution-card-cat img,
+    .caution-card-people img,
+    .caution-card-cricket img,
+    .caution-card-rain img {
+        height: 16vw;
+    }
+
+    .caution-card-cat h3,
+    .caution-card-people h3,
+    .caution-card-cricket h3,
+    .caution-card-rain h3 {
+        font-size: 2vw;
+    }
+
+    .caution-card-cat p,
+    .caution-card-people p,
+    .caution-card-cricket p,
+    .caution-card-rain p {
+        font-size: 13px;
+        line-height: 1.3;
+    }
+
+    .caution-card-cat span,
+    .caution-card-people span,
+    .caution-card-cricket span,
+    .caution-card-rain span {
+        margin-top: 12px;
+        padding: 6px 15px;
+        font-size: 13px;
+    }
+
+    /* ADVENTURE */
+    .living-heading {
+        width: 85%;
+        transform: translate(20px, -120px);
+    }
+
+    .living-heading h2 {
+        font-size: 3.5vw;
+    }
+
+    .living-heading p {
+        font-size: 16px;
+    }
+
+    /* BORROWING LIST */
+    .borrowing-list-section {
+        min-height: 950px;
+        padding: 0;
+    }
+
+    .borrowing-list-heading {
+        position: absolute;
+        top: 55px;
+        right: 2%;
+        margin: 0;
+        text-align: right;
+    }
+
+    /* TABLET */
+    @media (min-width: 768px) and (max-width: 1023px) {
+
+        .list {
+            width: 100%;
+            height: 650px;
+        }
+
+        /* Bobby Pin */
+        .Bobby-Pin {
+            left: 2%;
+            width: 13vw;
+        }
+
+        /* Leaf */
+        .Leaf {
+            left: 18%;
+            width: 14vw;
+        }
+
+        /* Cube Sugar */
+        .Cube-Sugar {
+            left: 34%;
+            width: 17vw;
+        }
+
+        /* Clothespin */
+        .clothespin {
+            left: 54%;
+            width: 19vw;
+        }
+
+        /* Tissue */
+        .item-Tissue {
+            left: 77%;
+            width: 20vw;
+        }
+
+        /* 이미지 크기에 맞춰 이름표도 조정 */
+        .item p {
+            box-sizing: border-box;
+            width: 100%;
+            min-width: 0;
+            padding: 10px 5px;
+            font-size: 16px;
+            white-space: nowrap;
+        }
+
+    }
+
+    /* RULE INTRO */
+    .rules-intro-section {
+        min-height: 700px;
+        padding: 80px 8%;
+    }
+
+    .rules-heading h2 {
+        font-size: 4.5vw;
+    }
+
+    .rules-heading p {
+        font-size: 15px;
+    }
+
+    /* RULE 01, 02 */
+    .rule-one {
+        min-height: 600px;
+    }
+
+    .rule-two {
+        min-height: 850px;
+    }
+
+    .rule-one .rule-content,
+    .rule-two .rule-content {
+        width: 55%;
+        padding: 35px 25px;
+    }
+
+    /* RULE 03, 04, 05 */
+    .rule-three,
+    .rule-four,
+    .rule-five {
+        min-height: 650px;
+        padding: 40px 0;
+    }
+
+    .rule-three .rule-content,
+    .rule-four .rule-content,
+    .rule-five .rule-content {
+        width: 42%;
+        padding: 25px 20px;
+    }
+
+    .rule-three .rule-content {
+        top: 200px;
+    }
+
+    .rule-three>img {
+        top: 200px;
+        width: 60%;
+    }
+
+    .rule-four>img {
+        width: 60%;
+    }
+
+    .rule-four .rule-content {
+        right: -1%;
+    }
+
+    .rule-five .rule-content {
+        left: 0;
+    }
+
+    .rule-five>img {
+        width: 60%;
+    }
+
+    /* RULE 공통 글자 */
+    .rule-content h3 {
+        font-size: 2.8vw;
+    }
+
+    .rule-content p:not(.rule-number) {
+        font-size: 14px;
+    }
+
+    .rule-number {
+        font-size: 17px;
+    }
+
+    .rule-content .more-button {
+        margin-top: 10px;
+        padding: 8px 18px;
+        font-size: 14px;
+    }
+
+    /* SECRET */
+    .secret-section {
+        min-height: 500px;
+        padding: 80px 8%;
+    }
+
+    .secret-caption {
+        top: 150px;
+        width: 55%;
+    }
+
+    .secret-caption h2 {
+        font-size: 4vw;
+    }
+
+    .secret-caption p {
+        font-size: 15px;
+    }
+
+    /* FOOTER */
+    .footer {
+        min-height: 900px;
+    }
+
+    .footer h2 {
+        font-size: 3vw;
+    }
+
+    .footer p {
+        font-size: 15px;
+    }
+}
+
+
+/* ================================
+       MOBILE RESPONSIVE
+    ================================ */
+
+@media (max-width: 767px) {
+
+    body {
+        width: 100%;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* HEADER */
+    .header {
+        height: auto;
+    }
+
+    .header-butbox {
+        height: 75px;
+    }
+
+    .eyebrow {
+        top: 28px;
+        font-size: 18px;
+    }
+
+    .main-nav {
+        gap: 10px;
+        width: 100%;
+        top: 90px
+    }
+
+    .main-nav span {
+        width: 85px;
+        height: 38px;
+        flex-shrink: 0;
+        font-size: 11px;
+
+    }
+
+    /* INTRO */
+    .intro {
+        min-height: 620px;
+        height: 100vh;
+        background-size: cover;
+    }
+
+    .intro h1 {
+        top: 28%;
+        width: 95%;
+        font-size: 80px;
+        line-height: 1.1;
+    }
+
+    .scroll-note {
+        position: absolute;
+        bottom: 120px;
+        width: 85%;
+        height: 50px;
+        font-size: 15px;
+    }
+
+    /* WELCOME */
+    .welcome-section {
+        padding: 100px 30px;
+        min-height: 720px;
+    }
+
+    .welcome-paper {
+        width: 92%;
+        height: 57%;
+    }
+
+    .welcome-frame {
+        width: 90%;
+        height: auto;
+    }
+
+    .welcome-image {
+        height: auto;
+    }
+
+    .welcome-caption {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        width: 100%;
+        margin-top: -1px;
+        padding: 12px;
+    }
+
+    .welcome-caption h2 {
+        font-size: 27px !important;
+    }
+
+    .welcome-caption p {
+        font-size: 15px !important;
+    }
+
+    /* TINY WORLD */
+    .tiny-world-section {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        min-height: 720px;
+        padding: 100px 30px;
+    }
+
+    .tiny-world-paper {
+        width: 85%;
+        height: 82%;
+    }
+
+    .tiny-world-caption {
+        position: relative;
+        top: -15px;
+        left: auto;
+        transform: none;
+        width: 88%;
+        padding: 22px;
+    }
+
+    .tiny-world-caption h2 {
+        font-size: 27px !important;
+    }
+
+    .tiny-world-caption p {
+        font-size: 15px !important;
+        line-height: 1.4;
+    }
+
+    .tiny-world-character {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        width: 70%;
+        max-height: 500px;
+        margin: 12px auto 15px;
+    }
+
+    /* DIFFERENT */
+    .different-section {
+        min-height: auto;
+        padding: 90px 20px 110px;
+        background-size: cover;
+
+        background-image: url("../images/M.DI background.png");
+        background-size: cover;
+        background-position: center;
+
+    }
+
+    .different-heading {
+        width: 100%;
+        margin: 0 0 35px;
+        padding: 17px;
+        transform: none;
+    }
+
+    .different-heading h2 {
+        font-size: 32px;
+    }
+
+    .different-heading p {
+        font-size: 16px;
+    }
+
+    .different-card-section {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        transform: none;
+    }
+
+    .different,
+    .different-brrower-card {
+        top: auto;
+        width: 70%;
+        padding: 37px 20px;
+    }
+
+    .human-card img,
+    .different-brrower-card img {
+        width: 145px;
+        height: 145px;
+    }
+
+    .different h3,
+    .different-brrower-card h3 {
+        font-size: 24px;
+    }
+
+    .different ul,
+    .different-brrower-card ul {
+        flex-wrap: wrap;
+        font-size: 14px;
+    }
+
+    .different p,
+    .different-brrower-card p {
+        font-size: 12px;
+    }
+
+    .different-shadowimage {
+        width: 100%;
+    }
+
+    .different-shadowimage img {
+        width: 85%;
+        height: auto;
+        max-height: 400px;
+    }
+
+    /* CAUTION */
+    .caution-section {
+        box-sizing: border-box;
+        height: auto;
+        margin-top: -70px;
+        margin-bottom: 0;
+        padding: 100px 20px;
+        background-image: url("../images/caution-mobile.png");
+        background-size: 100% auto;
+        background-position: center top;
+    }
+
+    /* 제목 */
+    .caution-heading {
+        width: 100%;
+        min-height: 0;
+        margin: 0 0 35px;
+        padding: 17px;
+        transform: none;
+    }
+
+    .caution-heading h2 {
+        font-size: 30px;
+        margin-top: 10px;
+    }
+
+    .caution-heading p {
+        font-size: 14px;
+    }
+
+    /* 카드 전체 */
+    .caution-card-section {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 24px 12px;
+        width: 100%;
+        margin: 0;
+        transform: none;
+    }
+
+    /* 카드 크기 */
+    .caution-card-cat,
+    .caution-card-people,
+    .caution-card-cricket,
+    .caution-card-rain {
+        box-sizing: border-box;
+        width: 43%;
+        min-height: 0;
+        margin: 0;
+        padding: 14px 10px;
+        border-radius: 22px;
+        text-align: center;
+    }
+
+    /* 카드 이미지 */
+    .caution-card-cat img,
+    .caution-card-people img,
+    .caution-card-cricket img,
+    .caution-card-rain img {
+        display: block;
+        width: 80%;
+        height: auto;
+        margin: 0 auto 13px;
+        border-width: 6px;
+    }
+
+    /* 카드 제목 */
+    .caution-card-cat h3,
+    .caution-card-people h3,
+    .caution-card-cricket h3,
+    .caution-card-rain h3 {
+        font-size: 19px;
+    }
+
+    /* 카드 설명 */
+    .caution-card-cat p,
+    .caution-card-people p,
+    .caution-card-cricket p,
+    .caution-card-rain p {
+        font-size: 13px;
+        line-height: 1.3;
+    }
+
+    /* More 버튼 */
+    .caution-card-cat span,
+    .caution-card-people span,
+    .caution-card-cricket span,
+    .caution-card-rain span {
+        display: inline-block;
+        margin-top: 12px;
+        padding: 6px 15px;
+        font-size: 13px;
+        border-radius: 30px;
+        text-align: center;
+    }
+
+    /* ADVENTURE */
+    .living-section {
+        display: flex;
+        align-items: center;
+        box-sizing: border-box;
+        min-height: 850px;
+        height: auto;
+        margin-top: 0;
+        margin-bottom: 0;
+        padding: 100px 25px;
+    }
+
+    .living-background img {
+        object-fit: cover;
+        background-image: url("../images/M.living background.png");
+    }
+
+    .living-heading {
+        width: 90%;
+        transform: none;
+    }
+
+    .living-heading h2 {
+        font-size: 32px !important;
+    }
+
+    .living-heading h2 span {
+        background-color: transparent;
+        padding: 0;
+        color: #ffffff;
+    }
+
+    .living-heading p {
+        max-width: 100% !important;
+        font-size: 16px !important;
+        line-height: 1.3 !important;
+    }
+
+    /* BORROWING LIST */
+    .borrowing-list-section {
+        min-height: auto;
+        padding: 55px 15px 70px;
+    }
+
+    .borrowing-list-heading {
+        position: relative;
+        top: auto;
+        right: auto;
+        margin-bottom: 35px;
+        text-align: center;
+    }
+
+    .borrowing-list-heading h2 span {
+        background-color: transparent;
+        padding: 0;
+        color: #ffffff;
+    }
+
+    .borrowing-list-heading h2 {
+        font-size: 38px !important;
+        margin-top: 40px !important;
+    }
+
+    .borrowing-list-heading p {
+        font-size: 16px !important;
+    }
+
+    .list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 35px 15px;
+        width: 100%;
+        height: auto;
+    }
+
+    .item {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 42%;
+    }
+
+    .item img,
+    .Bobby-Pin img,
+    .Leaf img,
+    .Cube-Sugar img,
+    .clothespin img,
+    .Tissue img {
+        width: 250%;
+        height: 250px;
+        object-fit: contain;
+        margin: 0 auto;
+    }
+
+    .item-Tissue p {
+        transform: translateY(-35px);
+    }
+
+    .clothespin img {
+        transform: translateY(28px);
+    }
+
+    /* 소품 이름표 */
+    .item p {
+        width: 110px;
+        min-width: 0;
+        height: 40px;
+        margin: 10px auto 0;
+        padding: 0;
+
+        background-color: #ffffff;
+        color: #3D2515;
+
+        font-size: 15px;
+        text-align: center;
+        border-radius: 50%;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* RULE INTRO */
+    .rules-intro-section {
+        min-height: 800px;
+        padding: 90px 25px;
+    }
+
+    .rules-heading h2 {
+        font-size: 34px;
+    }
+
+    .rules-heading p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    /* ================================
+                   RULE 01 ~ 05
+                ================================ */
+
+    /* 장식 요소 숨기기 */
+    .rule-rope,
+    .rule-tree-top,
+    .rule-tree-middle,
+    .rule-stick-one,
+    .rule-stick-two,
+    .rule-tree-bottom {
+        display: none;
+    }
+
+    /* RULE 전체 공통 */
+    .rule-one,
+    .rule-two,
+    .rule-three,
+    .rule-four,
+    .rule-five {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 0;
+        padding: 45px 20px;
+    }
+
+    /* 이미지 공통 */
+    .rule-one>img,
+    .rule-two>img,
+    .rule-three>img,
+    .rule-four>img,
+    .rule-five>img {
+        position: relative;
+        order: 1;
+        top: auto;
+        right: auto;
+        left: auto;
+        width: 85%;
+        height: auto;
+        max-height: 350px;
+        margin: 0 auto 20px;
+        object-fit: contain;
+    }
+
+    /* 텍스트 공통 */
+    .rule-one .rule-content,
+    .rule-two .rule-content,
+    .rule-three .rule-content,
+    .rule-four .rule-content,
+    .rule-five .rule-content {
+        position: relative;
+        order: 2;
+        top: auto;
+        right: auto;
+        left: auto;
+        width: 90%;
+        margin: 0;
+        padding: 25px 10px;
+        text-align: center;
+    }
+
+    /* 제목 */
+    .rule-content h3 {
+        font-size: 30px;
+    }
+
+    /* 설명 */
+    .rule-content p:not(.rule-number) {
+        font-size: 16px;
+    }
+
+    /* RULE 번호 */
+    .rule-number {
+        font-size: 20px;
+    }
+
+    .rule-content .more-button {
+        padding: 8px 20px;
+        font-size: 15px;
+        margin-top: 2px;
+    }
+
+    /* SECRET */
+    .secret-section {
+        min-height: 760px;
+        align-items: center;
+        justify-content: center;
+        padding: 70px 25px;
+    }
+
+    .secret-caption {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        text-align: center;
+    }
+
+    .secret-caption h2 {
+        font-size: 36px;
+    }
+
+    .secret-caption p {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    /* CLOSING */
+    .footer {
+        min-height: 650px;
+        padding: 70px 20px;
+    }
+
+    .footer h2 {
+        font-size: 25px;
+        padding: 8px 12px;
+    }
+
+    .footer p {
+        font-size: 18px;
+        word-break: normal;
+    }
+}
+
+
+/* ================================
+                                       MOBILE FLUID SIZE
+                                       화면 너비에 따라 글자 크기 조절
+                                    ================================ */
+
+@media (max-width: 767px) {
+
+    .intro h1 {
+        font-size: 20vw;
+    }
+
+    .scroll-note {
+        font-size: 4vw;
+    }
+
+    .welcome-caption h2,
+    .tiny-world-caption h2 {
+        font-size: 6vw;
+    }
+
+    .welcome-caption p,
+    .tiny-world-caption p {
+        font-size: 3.8vw;
+    }
+
+    .different-heading h2,
+    .caution-heading h2 {
+        font-size: 9vw;
+    }
+
+    .different-heading p,
+    .caution-heading p {
+        font-size: 4vw;
+    }
+
+    .different h3,
+    .different-brrower-card h3 {
+        font-size: 6vw;
+    }
+
+    .living-heading h2 {
+        font-size: 7vw;
+    }
+
+    .living-heading p {
+        font-size: 3.8vw;
+    }
+
+    .borrowing-list-heading h2 {
+        font-size: 9vw;
+    }
+
+    .borrowing-list-heading p {
+        font-size: 4vw;
+    }
+
+    .rules-heading h2 {
+        font-size: 8vw;
+    }
+
+    .rule-content h3 {
+        font-size: 7vw;
+    }
+
+    .secret-caption h2 {
+        font-size: 9vw;
+    }
+
+    .footer h2 {
+        font-size: 6vw;
+    }
+}

@@ -1,0 +1,192 @@
+/* ================================
+   ANIMATION
+================================ */
+
+
+/* 01. 첫 화면 등장 애니메이션 */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+/* 메인 제목 */
+.intro h1 {
+    animation: fadeUp 1.5s ease both;
+}
+
+/* 스크롤 안내 */
+.scroll-note {
+    animation: fadeUp 1.5s ease both;
+}
+
+
+/* 02. 네비게이션 버튼 */
+
+.main-nav span {
+    transition: all 0.6s ease;
+}
+
+.main-nav span:hover {
+    transform: translateY(-5px);
+    background-color: #B2C135;
+    color: #ffffff;
+}
+
+
+/* 03. 모든 MORE 버튼 */
+
+.more-button,
+.caution-card-cat>span,
+.caution-card-people>span,
+.caution-card-cricket>span,
+.caution-card-rain>span {
+    transition: background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+.human-card .more-button:hover,
+.different-brrower-card .more-button:hover {
+    background-color: #173E15;
+    color: #ffffff;
+}
+
+/* RULE 01~05 MORE 버튼 */
+.rule-content .more-button:hover {
+    background-color: #a45909;
+    color: #ffffff;
+    z-index: 4;
+}
+
+
+
+/* CAUTION MORE 버튼 */
+.caution-card-cat>span:hover {
+    background-color: #201f1b;
+    color: #ffffff;
+}
+
+
+.caution-card-people>span:hover {
+    background-color: #673004;
+    color: #ffffff;
+}
+
+.caution-card-cricket>span:hover {
+    background-color: #353c01;
+    color: #ffffff;
+}
+
+.caution-card-rain>span:hover {
+    background-color: #465959;
+    color: #ffffff;
+}
+
+/* 04. DIFFERENT 카드 */
+
+.different,
+.different-brrower-card {
+    transition: transform 0.3s ease;
+}
+
+.different:hover,
+.different-brrower-card:hover {
+    transform: translateY(-10px);
+}
+
+
+/* 05. CAUTION 카드 */
+
+.caution-card-cat,
+.caution-card-people,
+.caution-card-cricket,
+.caution-card-rain {
+    transition: transform 0.3s ease;
+}
+
+.caution-card-cat:hover,
+.caution-card-people:hover,
+.caution-card-cricket:hover,
+.caution-card-rain:hover {
+    transform: translateY(-8px);
+}
+
+
+/* 06. BORROWING LIST 이미지 */
+
+.item img {
+    transition: transform 0.3s ease;
+}
+
+.item img:hover {
+    transform: scale(1.1);
+}
+
+
+/* 07. 매달린 아리에티 좌우 흔들림 */
+
+@keyframes swing {
+    0% {
+        transform: rotate(-3deg);
+    }
+
+    50% {
+        transform: rotate(3deg);
+    }
+
+    100% {
+        transform: rotate(-3deg);
+    }
+}
+
+.rule-rope {
+    transform-origin: top center;
+    animation: swing 3s ease-in-out infinite;
+    pointer-events: none;
+}
+
+
+/* 08. FOOTER 제목 */
+
+.footer h2 {
+    transition: transform 0.3s ease;
+}
+
+.footer h2:hover {
+    transform: scale(1.05);
+}
+
+@keyframes softUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================================
+   WELCOME & TINY WORLD ANIMATION
+================================ */
+
+@keyframes softUp {
+    from {
+        opacity: 0;
+        translate: 0 40px;
+    }
+
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
+}
